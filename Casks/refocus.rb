@@ -1,6 +1,6 @@
 cask "refocus" do
   version "0.1.0"
-  sha256 "REPLACE_WITH_SHA256_FROM_PACKAGE_RELEASE"
+  sha256 "8b9ae0c8f178a8533d9cf03c64b71029e1062229db66d1e19474ced8d9f2f3bc"
 
   url "https://github.com/triffski/refocus-scarlett-mixer/releases/download/v#{version}/ReFocus-#{version}.zip"
   name "ReFocus"
@@ -19,6 +19,6 @@ cask "refocus" do
 
   zap trash: [
     "~/Library/Application Support/ReFocus",
-    "~/Library/Preferences/local.refocus.app.plist",
+    "~/Library/Preferences/co.triff.refocus.plist",
   ]
 end
